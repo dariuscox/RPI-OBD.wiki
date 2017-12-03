@@ -22,7 +22,7 @@
 9. After saving, type: **sudo systemctl enable rfcomm**
 10. Type **sudo reboot**, after reboot check the rfcomm status by typing: **systemctl status rfcomm**
 11. Type: **sudo vi /etc/rc.local** add this line: `sudo rfcomm bind rfcomm0 <XX:XX:XX:XX:XX:XX>` (Replace with the mac address of your device) and save.
-12. Type: **sudo reboot** once more and now the Pi should automatically connect to the OBDII on start up.
+12. Type: **sudo reboot** once more and now the Pi should automatically connect to the OBDII when attempting to access the /dev/rfcomm0 device.
 
 Reference sites:
 * [How to Bluetooth on the Raspberry PI](https://www.cnet.com/how-to/how-to-setup-bluetooth-on-a-raspberry-pi-3/)
