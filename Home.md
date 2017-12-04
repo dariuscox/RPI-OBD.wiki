@@ -9,7 +9,7 @@ Welcome to the RPI-OBD wiki!
 **Software Requirements**
 
 * Linux 
-* Python 2.7+
+* Python 3
 * python-OBD library installed
 * (optional) UART enabled on raspberry pi 
 
